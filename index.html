@@ -1,0 +1,1350 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Estoflex | Sofás e Estofados</title>
+
+    <meta name="description" content="Conheça o catálogo de sofás e estofados da Estoflex. Encontre seu modelo ideal e entre em contato pelo WhatsApp.">
+    <meta name="theme-color" content="#075963">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Estoflex | Sofás e Estofados">
+    <meta property="og:description" content="Conheça nosso catálogo de sofás e estofados. Encontre o modelo ideal para sua casa!">
+    <meta property="og:image" content="https://SEU-DOMINIO.com/imagens/estoflex-compartilhamento.jpg">
+    <meta property="og:image:alt" content="Catálogo de sofás e estofados Estoflex">
+    <meta property="og:locale" content="pt_BR">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23075963'/%3E%3Ctext x='50' y='69' font-size='65' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'%3EE%3C/text%3E%3C/svg%3E">
+
+    <style>
+        :root {
+            --cyan: #087f8c;
+            --cyan-dark: #075963;
+            --red: #df414b;
+            --red-dark: #bd303b;
+
+            --background: #f5f8f9;
+            --surface: #ffffff;
+            --text: #263238;
+            --muted: #64747b;
+            --border: #df414b;
+            --soft: #e7f4f5;
+            --header-text: #ffffff;
+            --photo-bg: #e7eff0;
+            --shadow: #00000012;
+        }
+
+        /* TEMA ESCURO */
+
+        html[data-theme="dark"] {
+            color-scheme: dark;
+
+            --background: #172327;
+            --surface: #202f34;
+            --text: #f0f5f6;
+            --muted: #b1c1c5;
+            --border: #087f8c;
+            --soft: #253c42;
+            --header-text: #ffffff;
+            --photo-bg: #30454b;
+            --shadow: #00000035;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--text);
+            background: var(--background);
+            transition: background .25s, color .25s;
+        }
+
+        button, a {
+            font: inherit;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        button:focus-visible, a:focus-visible, article:focus-visible {
+            outline: 3px solid var(--cyan);
+            outline-offset: 4px;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* CABEÇALHO */
+
+        header {
+            background: var(--cyan-dark);
+            color: var(--header-text);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 3px 12px #0002;
+        }
+
+        .header-content {
+            min-height: 78px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: white;
+        }
+
+        .brand-logo {
+            display: block;
+            width: 158px;
+            max-width: 36vw;
+            height: auto;
+            max-height: 54px;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+
+        footer .brand-logo {
+            width: 170px;
+            max-width: 42vw;
+        }
+
+        .logo h1 {
+            font-size: 23px;
+        }
+
+        .logo p {
+            font-size: 11px;
+            color: #d5e9eb;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .header-link {
+            color: white;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .theme-button {
+            border: 1px solid #ffffff80;
+            background: #ffffff15;
+            color: white;
+            padding: 9px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .theme-button:hover {
+            background: var(--red);
+            border-color: var(--red);
+        }
+
+        /* APRESENTAÇÃO */
+
+        .hero {
+            background: linear-gradient(120deg, var(--cyan-dark), var(--cyan));
+            color: white;
+            padding: 55px 0;
+            border-bottom: 5px solid var(--red);
+        }
+
+        .hero h2 {
+            font-size: clamp(28px, 5vw, 44px);
+            max-width: 650px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 580px;
+            line-height: 1.7;
+            color: #e5f5f6;
+        }
+
+        /* TÍTULOS */
+
+        .section-title {
+            margin-bottom: 22px;
+        }
+
+        .section-title h2 {
+            font-size: 26px;
+            margin-bottom: 6px;
+        }
+
+        .section-title p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* VITRINE */
+
+        .vitrine {
+            padding: 45px 0 30px;
+        }
+
+        .carousel-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .carousel-buttons {
+            display: flex;
+            gap: 8px;
+        }
+
+        .arrow {
+            width: 40px;
+            height: 40px;
+            border: none;
+            border-radius: 50%;
+            background: var(--cyan);
+            color: white;
+            font-size: 23px;
+            cursor: pointer;
+            transition: .2s;
+        }
+
+        .arrow:hover {
+            background: var(--red);
+        }
+
+        .carousel-window {
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .carousel-track {
+            display: flex;
+            gap: 16px;
+            transition: transform .5s ease;
+        }
+
+        .carousel-card {
+            flex: 0 0 82%;
+            background: var(--surface);
+            border: 2px solid var(--border);
+            border-radius: 13px;
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: 0 4px 15px var(--shadow);
+            transition: .2s;
+        }
+
+        .carousel-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .carousel-card .photo {
+            height: 190px;
+        }
+
+        .carousel-info {
+            padding: 15px;
+        }
+
+        .carousel-info h3 {
+            font-size: 17px;
+            margin-bottom: 6px;
+        }
+
+        .carousel-info p {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        /* FOTOS */
+
+        .photo {
+            background: var(--photo-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--muted);
+            font-size: 13px;
+            text-align: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* CATÁLOGO */
+
+        .catalog {
+            padding: 45px 0 65px;
+        }
+
+        .catalog-title {
+            border-left: 5px solid var(--red);
+            padding-left: 14px;
+            margin-bottom: 25px;
+        }
+
+        .catalog-title h2 {
+            font-size: 26px;
+        }
+
+        .catalog-title p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 13px;
+        }
+
+        .product-card {
+            background: var(--surface);
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: .2s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px var(--shadow);
+        }
+
+        .product-card .photo {
+            height: 145px;
+        }
+
+        .product-info {
+            padding: 12px;
+        }
+
+        .product-info h3 {
+            font-size: 15px;
+            margin-bottom: 7px;
+        }
+
+        .product-info span {
+            color: var(--cyan);
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        /* DETALHES */
+
+        .detail-modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: #000b;
+            z-index: 30;
+            overflow-y: auto;
+            padding: 20px;
+        }
+
+        .detail-modal.active {
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+        }
+
+        .detail-content {
+            background: var(--surface);
+            width: 100%;
+            max-width: 850px;
+            margin: auto;
+            border: 2px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+            position: relative;
+            animation: appear .25s ease;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .close-button {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            width: 38px;
+            height: 38px;
+            border: none;
+            border-radius: 50%;
+            background: var(--red);
+            color: white;
+            font-size: 22px;
+            cursor: pointer;
+            z-index: 2;
+        }
+
+        .detail-photo {
+            height: 300px;
+            cursor: zoom-in;
+        }
+
+        .detail-info {
+            padding: 25px;
+        }
+
+        .detail-info h2 {
+            font-size: 27px;
+            margin-bottom: 12px;
+        }
+
+        .detail-info p {
+            color: var(--muted);
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .whatsapp-button {
+            display: inline-block;
+            background: #168d54;
+            color: white;
+            padding: 13px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: .2s;
+        }
+
+        .whatsapp-button:hover {
+            background: #116e42;
+        }
+
+        /* VISUALIZADOR DE IMAGEM */
+
+        .image-viewer {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 50;
+            background: #000e;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            cursor: zoom-out;
+        }
+
+        .image-viewer.active {
+            display: flex;
+        }
+
+        .image-viewer img {
+            max-width: 100%;
+            max-height: 90vh;
+            object-fit: contain;
+        }
+
+        .image-close {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            color: white;
+            background: none;
+            border: none;
+            font-size: 35px;
+            cursor: pointer;
+        }
+
+        /* CONTATO */
+
+        .contact {
+            background: var(--cyan-dark);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            border-top: 5px solid var(--red);
+        }
+
+        .contact h2 {
+            font-size: 27px;
+            margin-bottom: 12px;
+        }
+
+        .contact p {
+            max-width: 600px;
+            margin: 0 auto 22px;
+            line-height: 1.7;
+            color: #d9edef;
+        }
+
+        .contact .whatsapp-button {
+            background: var(--red);
+        }
+
+        .contact .whatsapp-button:hover {
+            background: var(--red-dark);
+        }
+
+        /* RODAPÉ */
+
+        footer {
+            background: #202b30;
+            color: white;
+            padding: 25px 0;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        footer .logo p {
+            color: #b9cccf;
+        }
+
+        /* RESPONSIVIDADE */
+
+        @media (max-width: 420px) {
+            .brand-logo {
+                width: 124px;
+                max-width: 34vw;
+            }
+
+            footer .brand-logo {
+                width: 145px;
+            }
+
+            .header-actions {
+                gap: 8px;
+            }
+
+            .header-link {
+                font-size: 12px;
+            }
+        }
+
+        @media (min-width: 600px) {
+            .carousel-card {
+                flex-basis: calc((100% - 32px) / 3);
+            }
+
+            .product-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 18px;
+            }
+
+            .product-card .photo {
+                height: 190px;
+            }
+
+            .detail-layout {
+                display: grid;
+                grid-template-columns: 1.1fr .9fr;
+                align-items: center;
+            }
+
+            .detail-photo {
+                height: 100%;
+                min-height: 380px;
+            }
+        }
+
+        @media (min-width: 950px) {
+            .product-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .carousel-card {
+                flex-basis: calc((100% - 48px) / 4);
+            }
+
+            .hero {
+                padding: 75px 0;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .header-link {
+                display: none;
+            }
+
+            .logo h1 {
+                font-size: 20px;
+            }
+
+            .theme-button {
+                padding: 8px;
+                font-size: 12px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header>
+        <div class="container header-content">
+
+            <a href="#" class="logo" aria-label="Estoflex - Página inicial">
+                <img class="brand-logo" src="imagens/logo-estoflex.png" alt="Estoflex">
+            </a>
+
+            <div class="header-actions">
+
+                <a href="#catalogo" class="header-link">
+                    Ver catálogo ↓
+                </a>
+
+                <button
+                    class="theme-button"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Ativar tema escuro"
+                    aria-pressed="false">
+                    🌙 Escuro
+                </button>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- APRESENTAÇÃO -->
+
+    <section class="hero">
+        <div class="container">
+            <h2>Conforto e estilo para transformar seu ambiente</h2>
+
+            <p>
+                Conheça nosso catálogo de sofás e estofados.
+                Encontre o modelo ideal para sua casa e entre em
+                contato conosco para saber mais.
+            </p>
+        </div>
+    </section>
+
+    <!-- VITRINE -->
+
+    <section class="vitrine container">
+
+        <div class="carousel-header">
+
+            <div class="section-title">
+                <h2>Destaques</h2>
+                <p>Confira algumas opções do nosso catálogo.</p>
+            </div>
+
+            <div class="carousel-buttons">
+                <button class="arrow" id="prev" aria-label="Produto anterior">‹</button>
+                <button class="arrow" id="next" aria-label="Próximo produto">›</button>
+            </div>
+
+        </div>
+
+        <div class="carousel-window">
+            <div class="carousel-track" id="carousel">
+            </div>
+        </div>
+
+    </section>
+
+    <!-- CATÁLOGO -->
+
+    <section class="catalog container" id="catalogo">
+
+        <div class="catalog-title">
+            <h2>Nosso catálogo completo</h2>
+            <p>Confira todos os nossos modelos disponíveis.</p>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+        </div>
+
+    </section>
+
+    <!-- DETALHES -->
+
+    <div
+        class="detail-modal"
+        id="detail-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="detail-name">
+
+        <div class="detail-content">
+
+            <button class="close-button" id="close-detail" aria-label="Fechar detalhes">
+                ×
+            </button>
+
+            <div class="detail-layout">
+
+                <div class="photo detail-photo" id="detail-photo">
+                    Foto do produto
+                </div>
+
+                <div class="detail-info">
+
+                    <h2 id="detail-name">Produto</h2>
+
+                    <p id="detail-description">
+                        Descrição do produto.
+                    </p>
+
+                    <a
+                        href="#"
+                        class="whatsapp-button"
+                        id="product-whatsapp"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Conversar pelo WhatsApp
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOTO AMPLIADA -->
+
+    <div class="image-viewer" id="image-viewer" role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+
+        <button class="image-close" id="close-image" aria-label="Fechar imagem">
+            ×
+        </button>
+
+        <img src="" alt="Foto ampliada do produto" id="expanded-image">
+
+    </div>
+
+    <!-- CONTATO -->
+
+    <section class="contact">
+
+        <div class="container">
+
+            <h2>Não encontrou o que queria?</h2>
+
+            <p>
+                Quer algo mais específico? Tem alguma ideia em mente?
+                Entre em contato conosco pelo WhatsApp!
+            </p>
+
+            <a
+                href="#"
+                class="whatsapp-button"
+                id="general-whatsapp"
+                target="_blank"
+                rel="noopener noreferrer">
+                Fale conosco pelo WhatsApp
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        <div class="container footer-content">
+
+            <a href="#" class="logo">
+                <img class="brand-logo" src="imagens/logo-estoflex.png" alt="Estoflex">
+            </a>
+
+            <p>Entre em contato conosco!</p>
+
+        </div>
+
+    </footer>
+
+    <script>
+
+        // TEMA CLARO E ESCURO
+
+        const themeButton = document.getElementById("theme-toggle");
+
+        function aplicarTema(tema) {
+
+            document.documentElement.setAttribute("data-theme", tema);
+
+            const escuro = tema === "dark";
+
+            themeButton.textContent = escuro
+                ? "☀️ Claro"
+                : "🌙 Escuro";
+
+            themeButton.setAttribute("aria-pressed", String(escuro));
+
+            themeButton.setAttribute(
+                "aria-label",
+                escuro ? "Ativar tema claro" : "Ativar tema escuro"
+            );
+
+            document.querySelector('meta[name="theme-color"]')
+                .setAttribute("content", escuro ? "#172327" : "#075963");
+
+            try {
+                localStorage.setItem("estoflex-tema", tema);
+            } catch (erro) {
+                // O site continua funcionando sem armazenamento local.
+            }
+        }
+
+        let temaInicial = "light";
+
+        try {
+            temaInicial = localStorage.getItem("estoflex-tema") || "light";
+        } catch (erro) {
+            temaInicial = "light";
+        }
+
+        aplicarTema(temaInicial);
+
+        themeButton.addEventListener("click", () => {
+
+            const temaAtual = document.documentElement.getAttribute("data-theme");
+
+            aplicarTema(temaAtual === "light" ? "dark" : "light");
+
+        });
+
+
+        // CONFIGURAÇÕES DOS PRODUTOS
+
+        const telefone = "5544984461151";
+
+        const produtos = [
+            {
+                id: 1,
+                nome: "Sofá 01",
+                descricao: "Modelo em tom bege, com chaise lateral, assentos largos e encostos divididos em almofadas. Os braços são retos e robustos, criando um visual clássico e confortável para salas amplas.",
+                imagem: "imagens/sofa-01.webp"
+            },
+            {
+                id: 2,
+                nome: "Sofá 02",
+                descricao: "Sofá em tom azul-acinzentado, com três lugares, assentos profundos e encostos formados por almofadas volumosas. O tecido tem aparência mesclada e os braços largos reforçam o visual aconchegante.",
+                imagem: "imagens/sofa-02.webp"
+            },
+            {
+                id: 3,
+                nome: "Sofá 03",
+                descricao: "Modelo em cinza-escuro mesclado, com assentos amplos e encostos estofados em gomos. Possui braços largos e formato robusto, com aparência moderna e bastante acolchoada.",
+                imagem: "imagens/sofa-03.webp"
+            },
+            {
+                id: 4,
+                nome: "Sofá 04",
+                descricao: "Sofá de canto em marrom-escuro, com encosto capitonê e módulos de assento amplos. O formato em L aproveita o espaço da sala e combina com uma decoração de tons mais sóbrios.",
+                imagem: "imagens/sofa-04.webp"
+            },
+            {
+                id: 5,
+                nome: "Sofá 05",
+                descricao: "Modelo de canto em cinza-claro, com formato em L, assentos largos e encostos divididos em almofadas. Os braços são largos e retos, deixando o conjunto com aparência discreta e contemporânea.",
+                imagem: "imagens/sofa-05.webp"
+            },
+            {
+                id: 6,
+                nome: "Sofá 06",
+                descricao: "Sofá de canto em bege acinzentado, com várias almofadas no encosto e assentos espaçosos. O formato em L e os braços largos dão destaque ao conjunto, que tem aparência acolhedora.",
+                imagem: "imagens/sofa-06.webp"
+            },
+            {
+                id: 7,
+                nome: "Sofá 07",
+                descricao: "Conjunto de dois sofás em marrom, um de dois lugares e outro maior. Os encostos possuem almofadas com listras, criando contraste com o tecido liso dos assentos e dos braços.",
+                imagem: "imagens/sofa-07.webp"
+            },
+            {
+                id: 8,
+                nome: "Sofá 08",
+                descricao: "Sofá de três lugares em cinza mesclado, com encosto alto e acolchoado, assentos largos e braços retos. O acabamento texturizado cria um visual marcante e combina com ambientes modernos.",
+                imagem: "imagens/sofa-08.webp"
+            },
+            {
+                id: 9,
+                nome: "Sofá 09",
+                descricao: "Conjunto em tons de cinza composto por sofá e poltrona. As peças têm assentos e encostos acolchoados, braços arredondados e tecido com aparência mesclada.",
+                imagem: "imagens/sofa-09.webp"
+            },
+            {
+                id: 10,
+                nome: "Sofá 10",
+                descricao: "Sofá de canto em marrom, com assentos largos, encostos compostos por almofadas soltas e braços retos. O formato em L oferece uma área ampla para acomodar a família e receber visitas.",
+                imagem: "imagens/sofa-10.webp"
+            },
+            {
+                id: 11,
+                nome: "Sofá 11",
+                descricao: "Modelo de canto em vermelho, com vários encostos individuais e assentos amplos. A extensão lateral forma um espaço generoso para relaxar, enquanto a cor vibrante se destaca na decoração.",
+                imagem: "imagens/sofa-11.webp"
+            },
+            {
+                id: 12,
+                nome: "Sofá 12",
+                descricao: "Sofá de canto amplo em cinza-claro, com composição modular, assentos espaçosos e almofadas decorativas estampadas no encosto. O formato acompanha duas laterais da sala e cria uma área de convivência maior.",
+                imagem: "imagens/sofa-12.webp"
+            },
+            {
+                id: 13,
+                nome: "Sofá 13",
+                descricao: "Sofá em cinza-claro, com linhas retas, braços largos e dois grandes encostos acolchoados. O visual é simples e versátil, combinando facilmente com diferentes estilos de decoração.",
+                imagem: "imagens/sofa-13.webp"
+            },
+            {
+                id: 14,
+                nome: "Sofá 14",
+                descricao: "Conjunto de sofás em tom claro, com linhas retas, assentos amplos e braços baixos. As peças têm aparência clean e formam uma composição equilibrada para salas de estar.",
+                imagem: "imagens/sofa-14.webp"
+            },
+            {
+                id: 15,
+                nome: "Sofá 15",
+                descricao: "Conjunto em tons de cinza, com um sofá maior e outro menor. Os encostos combinam almofadas lisas e estampadas, enquanto os assentos largos deixam o conjunto visualmente confortável.",
+                imagem: "imagens/sofa-15.webp"
+            },
+            {
+                id: 16,
+                nome: "Sofá 16",
+                descricao: "Sofá de canto em tom rosa arroxeado, com formato em L, assentos amplos e encostos divididos em almofadas retangulares. O design tem linhas simples e cor que chama a atenção no ambiente.",
+                imagem: "imagens/sofa-16.webp"
+            },
+            {
+                id: 17,
+                nome: "Sofá 17",
+                descricao: "Modelo modular em vermelho, com assentos profundos, encostos acolchoados e extensões laterais. A composição oferece bastante espaço para sentar e permite acomodar várias pessoas.",
+                imagem: "imagens/sofa-17.webp"
+            },
+            {
+                id: 18,
+                nome: "Sofá 18",
+                descricao: "Sofá de canto em bege-claro, com chaise lateral, assentos profundos e encostos altos formados por almofadas volumosas. O conjunto tem aparência macia e combina com ambientes de cores neutras.",
+                imagem: "imagens/sofa-18.webp"
+            },
+            {
+                id: 19,
+                nome: "Sofá 19",
+                descricao: "Sofá de canto em cinza-escuro, com chaise lateral, assentos largos e encostos acolchoados em camadas. Os braços são amplos e o tecido tem textura mesclada, dando um aspecto moderno ao modelo.",
+                imagem: "imagens/sofa-19.webp"
+            },
+            {
+                id: 20,
+                nome: "Sofá 20",
+                descricao: "Sofá de canto em bege, com braços largos e almofadas de encosto que alternam tecido liso e listrado. O formato em L cria uma área ampla de assentos e combina com ambientes claros.",
+                imagem: "imagens/sofa-20.webp"
+            },
+            {
+                id: 21,
+                nome: "Sofá 21",
+                descricao: "Modelo em tom terracota, com módulos de assento profundos, encostos baixos e braços largos. A cor quente e o formato robusto dão personalidade ao ambiente.",
+                imagem: "imagens/sofa-21.webp"
+            },
+            {
+                id: 22,
+                nome: "Sofá 22",
+                descricao: "Sofá em cinza-claro, com assentos muito amplos e profundos, encostos acolchoados e braços largos. O desenho baixo e espaçoso valoriza o conforto e oferece bastante área para relaxar.",
+                imagem: "imagens/sofa-22.webp"
+            }
+        ];
+
+
+        // CRIAÇÃO DOS CARTÕES
+
+        function criarProduto(produto, destaque = false) {
+
+            const card = document.createElement("article");
+
+            card.className = destaque
+                ? "carousel-card"
+                : "product-card";
+
+            card.setAttribute("tabindex", "0");
+
+            card.setAttribute("role", "button");
+
+            card.setAttribute("aria-label", `Ver detalhes de ${produto.nome}`);
+
+            const foto = produto.imagem
+                ? `<img src="${produto.imagem}" alt="${produto.nome}" loading="lazy">`
+                : "Foto do produto";
+
+            card.innerHTML = `
+
+                <div class="photo">${foto}</div>
+
+                <div class="${destaque ? "carousel-info" : "product-info"}">
+
+                    <h3>${produto.nome}</h3>
+
+                    ${destaque
+                        ? "<p>Confira este modelo.</p>"
+                        : "<span>Ver detalhes →</span>"}
+
+                </div>
+
+            `;
+
+            card.addEventListener("click", () => abrirDetalhes(produto));
+
+            card.addEventListener("keydown", event => {
+
+                if (event.key === "Enter" || event.key === " ") {
+
+                    event.preventDefault();
+
+                    abrirDetalhes(produto);
+
+                }
+
+            });
+
+            return card;
+        }
+
+
+        // CATÁLOGO COMPLETO
+
+        const grade = document.getElementById("product-grid");
+
+        produtos.forEach(produto => {
+
+            grade.appendChild(criarProduto(produto));
+
+        });
+
+
+        // SELEÇÃO ALEATÓRIA DOS 8 DESTAQUES
+
+        function embaralhar(lista) {
+
+            const copia = [...lista];
+
+            for (let i = copia.length - 1; i > 0; i--) {
+
+                const j = Math.floor(Math.random() * (i + 1));
+
+                [copia[i], copia[j]] = [copia[j], copia[i]];
+
+            }
+
+            return copia;
+        }
+
+        const destaques = embaralhar(produtos).slice(0, 8);
+
+        const carousel = document.getElementById("carousel");
+
+        destaques.forEach(produto => {
+
+            carousel.appendChild(criarProduto(produto, true));
+
+        });
+
+
+        // CONTROLE DO CARROSSEL
+
+        let indice = 0;
+
+        let temporizador;
+
+        function quantidadeVisivel() {
+
+            if (window.innerWidth >= 950) return 4;
+
+            if (window.innerWidth >= 600) return 3;
+
+            return 1;
+        }
+
+        function atualizarCarrossel() {
+
+            const primeiro = carousel.children[0];
+
+            if (!primeiro) return;
+
+            const largura = primeiro.getBoundingClientRect().width;
+
+            const gap = 16;
+
+            carousel.style.transform =
+                `translateX(-${indice * (largura + gap)}px)`;
+        }
+
+        function moverCarrossel(direcao) {
+
+            const maximo = Math.max(
+                0,
+                destaques.length - quantidadeVisivel()
+            );
+
+            indice += direcao;
+
+            if (indice > maximo) {
+                indice = 0;
+            }
+
+            if (indice < 0) {
+                indice = maximo;
+            }
+
+            atualizarCarrossel();
+
+        }
+
+        function reiniciarTemporizador() {
+
+            clearTimeout(temporizador);
+
+            const tempo = Math.floor(Math.random() * 3001) + 5000;
+
+            temporizador = setTimeout(() => {
+
+                moverCarrossel(1);
+
+                reiniciarTemporizador();
+
+            }, tempo);
+
+        }
+
+        document.getElementById("next").addEventListener("click", () => {
+
+            moverCarrossel(1);
+
+            reiniciarTemporizador();
+
+        });
+
+        document.getElementById("prev").addEventListener("click", () => {
+
+            moverCarrossel(-1);
+
+            reiniciarTemporizador();
+
+        });
+
+        window.addEventListener("resize", () => {
+
+            indice = 0;
+
+            atualizarCarrossel();
+
+        });
+
+        reiniciarTemporizador();
+
+
+        // ABRIR DETALHES
+
+        const modal = document.getElementById("detail-modal");
+
+        let produtoAtual = null;
+
+        function abrirDetalhes(produto) {
+
+            produtoAtual = produto;
+
+            document.getElementById("detail-name").textContent =
+                produto.nome;
+
+            document.getElementById("detail-description").textContent =
+                produto.descricao;
+
+            const foto = document.getElementById("detail-photo");
+
+            foto.innerHTML = "";
+
+            if (produto.imagem) {
+
+                const img = document.createElement("img");
+
+                img.src = produto.imagem;
+
+                img.alt = `Foto de ${produto.nome}`;
+
+                foto.appendChild(img);
+
+                foto.onclick = () => ampliarImagem(produto.imagem);
+
+            } else {
+
+                foto.textContent = "Foto do produto";
+
+                foto.onclick = null;
+
+            }
+
+            const mensagem =
+                `Olá! Gostaria de conversar sobre o sofá ${produto.nome}.`;
+
+            document.getElementById("product-whatsapp").href =
+                `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`;
+
+            modal.classList.add("active");
+
+            document.body.style.overflow = "hidden";
+
+            document.getElementById("close-detail").focus();
+
+        }
+
+
+        // FECHAR DETALHES
+
+        function fecharDetalhes() {
+
+            modal.classList.remove("active");
+
+            if (!visualizador.classList.contains("active")) {
+
+                document.body.style.overflow = "";
+
+            }
+
+            produtoAtual = null;
+
+        }
+
+        document.getElementById("close-detail").addEventListener(
+            "click",
+            fecharDetalhes
+        );
+
+        modal.addEventListener("click", event => {
+
+            if (event.target === modal) {
+
+                fecharDetalhes();
+
+            }
+
+        });
+
+
+        // AMPLIAR FOTOGRAFIA
+
+        const visualizador = document.getElementById("image-viewer");
+
+        function ampliarImagem(caminho) {
+
+            document.getElementById("expanded-image").src = caminho;
+
+            visualizador.classList.add("active");
+
+            document.body.style.overflow = "hidden";
+
+        }
+
+        function fecharImagem() {
+
+            visualizador.classList.remove("active");
+
+            document.getElementById("expanded-image").src = "";
+
+            if (!modal.classList.contains("active")) {
+
+                document.body.style.overflow = "";
+
+            }
+
+        }
+
+        document.getElementById("close-image").addEventListener(
+            "click",
+            fecharImagem
+        );
+
+        visualizador.addEventListener("click", event => {
+
+            if (event.target === visualizador) {
+
+                fecharImagem();
+
+            }
+
+        });
+
+
+        // WHATSAPP GERAL
+
+        const mensagemGeral =
+            "Olá! Gostaria de conversar sobre os sofás e estofados da Estoflex.";
+
+        document.getElementById("general-whatsapp").href =
+            `https://wa.me/${telefone}?text=${encodeURIComponent(mensagemGeral)}`;
+
+
+        // FECHAR COM ESC
+
+        document.addEventListener("keydown", event => {
+
+            if (event.key === "Escape") {
+
+                fecharImagem();
+
+                fecharDetalhes();
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
