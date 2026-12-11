@@ -48,3 +48,8 @@ Atualização v3:
 - Ciano mais claro no tema claro (#5BCBD8) em todas as páginas.
 - Ciano mais escuro no tema escuro (#197783) em todas as páginas.
 - Nomes completos dos proprietários: Miguel Rubens da Silva e Nilva Eloise Braga.
+
+
+Atualização v4:
+- O botão de WhatsApp abre diretamente o chat do número oficial da Estoflex, sem seletor de contatos.
+- A foto não é anexada automaticamente porque links wa.me não aceitam anexos; a mensagem identifica o modelo escolhido.

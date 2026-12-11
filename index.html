@@ -234,31 +234,10 @@ function abrirDetalhes(produto) {
   foto.appendChild(img);foto.onclick=()=>ampliarImagem(produto.imagem,produto.nome);
   const mensagem=`Olá! Gostaria de conversar sobre o modelo ${produto.nome} da Estoflex.`;
   const botaoWhatsApp=$("product-whatsapp");
+  // Abre diretamente a conversa com o número oficial da Estoflex.
+  // Links wa.me não permitem anexar arquivos automaticamente.
   botaoWhatsApp.href=`https://wa.me/${TELEFONE}?text=${encodeURIComponent(mensagem)}`;
-  botaoWhatsApp.onclick=async (evento)=>{
-    // Em navegadores compatíveis (normalmente celulares), abre o menu de compartilhamento
-    // com a foto anexada; o visitante pode escolher o WhatsApp.
-    if(navigator.share && navigator.canShare && window.isSecureContext){
-      evento.preventDefault();
-      try{
-        const resposta=await fetch(produto.imagem,{cache:"force-cache"});
-        if(!resposta.ok) throw new Error("Não foi possível carregar a foto.");
-        const blob=await resposta.blob();
-        const arquivo=new File([blob],`${produto.nome.replace(/[^a-z0-9]/gi,"-").toLowerCase()}.webp`,{type:blob.type||"image/webp"});
-        const dados={files:[arquivo],title:produto.nome,text:mensagem};
-        if(navigator.canShare({files:[arquivo]})){
-          await navigator.share(dados);
-        }else{
-          window.location.href=botaoWhatsApp.href;
-        }
-      }catch(erro){
-        if(erro.name!=="AbortError"){
-          // Se o compartilhamento de arquivo falhar, abre a conversa com o texto do produto.
-          window.location.href=botaoWhatsApp.href;
-        }
-      }
-    }
-  };
+  botaoWhatsApp.onclick=null;
   modal.classList.add("active");modal.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";$("close-detail").focus();
 }
 function fecharDetalhes() {
