@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estoflex | Catálogo de Sofás e Estofados em Maringá</title>
 <meta name="description" content="Conheça os modelos de sofás e estofados da Estoflex em Maringá/PR. Explore nosso catálogo e fale diretamente conosco pelo WhatsApp.">
-<meta name="theme-color" content="#20aebe">
+<meta name="theme-color" content="#5bcbd8">
 <meta name="robots" content="index,follow">
 <!-- Após publicar, substitua os dois endereços abaixo pelo URL público definitivo do GitHub Pages/domínio próprio. -->
 <meta property="og:type" content="website">
@@ -35,8 +35,8 @@
 }
 </script>
 <style>
-:root{--cyan:#20aebe;--cyan-dark:#087f91;--bg:#f5f8f9;--surface:#fff;--text:#263238;--muted:#63747b;--border:#20282c;--soft:#e8f3f5;--photo:#eaf0f1;--shadow:#00000012;--header:#087f91;--focus:#087f91}
-html[data-theme="dark"]{--cyan:#49c6d3;--cyan-dark:#174b53;--bg:#172327;--surface:#202f34;--text:#f0f5f6;--muted:#b1c1c5;--border:#f2f6f7;--soft:#253c42;--photo:#30454b;--shadow:#00000040;--header:#102f35;--focus:#69d4df;color-scheme:dark}
+:root{--cyan:#5bcbd8;--cyan-dark:#087f91;--bg:#f5f8f9;--surface:#fff;--text:#263238;--muted:#63747b;--border:#20282c;--soft:#e8f3f5;--photo:#eaf0f1;--shadow:#00000012;--header:#087f91;--focus:#087f91}
+html[data-theme="dark"]{--cyan:#197783;--cyan-dark:#123f46;--bg:#172327;--surface:#202f34;--text:#f0f5f6;--muted:#b1c1c5;--border:#f2f6f7;--soft:#253c42;--photo:#30454b;--shadow:#00000040;--header:#102f35;--focus:#55b9c5;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;transition:background .2s,color .2s}
@@ -49,7 +49,7 @@ header{position:sticky;top:0;z-index:20;background:var(--header);color:#fff;box-
 .header-link{font-weight:700;font-size:14px}
 .theme-button{border:1px solid #ffffff80;background:#ffffff14;color:#fff;border-radius:9px;padding:9px 12px;cursor:pointer;font-weight:700}
 .theme-button:hover{background:#ffffff28}
-.hero{background:linear-gradient(120deg,#075965,#087f91);color:#fff;padding:clamp(48px,8vw,82px) 0;border-bottom:5px solid var(--cyan)}
+.hero{background:linear-gradient(120deg,var(--header),var(--cyan-dark));color:#fff;padding:clamp(48px,8vw,82px) 0;border-bottom:5px solid var(--cyan)}
 .hero h1{font-size:clamp(29px,5vw,46px);line-height:1.12;max-width:720px;margin-bottom:16px}
 .hero p{max-width:620px;color:#e5f5f6;line-height:1.75}
 .vitrine,.catalog{padding:48px 0}
@@ -58,7 +58,7 @@ header{position:sticky;top:0;z-index:20;background:var(--header);color:#fff;box-
 .section-heading p,.catalog-heading p{color:var(--muted);font-size:14px}
 .carousel-header{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:18px}
 .carousel-buttons{display:flex;gap:8px}
-.arrow{width:42px;height:42px;border:0;border-radius:50%;background:var(--cyan);color:#fff;font-size:25px;cursor:pointer}
+.arrow{width:42px;height:42px;border:0;border-radius:50%;background:var(--cyan);color:#173238;font-size:25px;cursor:pointer}
 .arrow:hover{filter:brightness(.9)}
 .carousel-window{overflow:hidden;width:100%}
 .carousel-track{display:flex;gap:16px;transition:transform .45s ease;will-change:transform}
@@ -156,7 +156,7 @@ function aplicarTema(tema) {
   themeButton.textContent = dark ? "☀️ Claro" : "🌙 Escuro";
   themeButton.setAttribute("aria-pressed", String(dark));
   themeButton.setAttribute("aria-label", dark ? "Ativar tema claro" : "Ativar tema escuro");
-  document.querySelector('meta[name="theme-color"]').content = dark ? "#172327" : "#20aebe";
+  document.querySelector('meta[name="theme-color"]').content = dark ? "#172327" : "#5bcbd8";
   try { localStorage.setItem("estoflex-tema", tema); } catch (_) {}
 }
 let temaInicial = "light";

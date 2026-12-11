@@ -42,3 +42,9 @@ Atualização v2:
 - Paleta ciano mais clara aplicada ao catálogo e à página Sobre nós.
 - Cartão dos proprietários simplificado com espaço branco reservado e nomes Miguel e Nilva.
 - Botão de contato do produto tenta compartilhar a foto anexada em navegadores compatíveis; caso contrário, usa o link normal do WhatsApp com a mensagem.
+
+
+Atualização v3:
+- Ciano mais claro no tema claro (#5BCBD8) em todas as páginas.
+- Ciano mais escuro no tema escuro (#197783) em todas as páginas.
+- Nomes completos dos proprietários: Miguel Rubens da Silva e Nilva Eloise Braga.
