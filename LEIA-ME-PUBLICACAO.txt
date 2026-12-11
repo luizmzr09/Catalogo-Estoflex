@@ -1,0 +1,38 @@
+ESTOFLEX — CATÁLOGO DIGITAL
+===========================
+
+Conteúdo:
+- index.html: catálogo com 22 modelos, carrossel, detalhes, ampliação e WhatsApp.
+- sobre-nos.html: página institucional.
+- imagens/: fotografias, logo, favicon e imagem para compartilhamento.
+- LEIA-ME-PUBLICACAO.txt: orientações de publicação e SEO.
+
+PUBLICAÇÃO NO GITHUB PAGES
+1. Extraia este ZIP.
+2. No mesmo repositório já utilizado pelo site, substitua os arquivos antigos pelos arquivos desta pasta, preservando a estrutura.
+3. Faça commit/push para a branch configurada no GitHub Pages.
+4. Não crie um novo repositório.
+
+IMPORTANTE — CONFIGURAR URL DEFINITIVA
+O domínio final do site não foi informado. Por isso, os metadados og:url, og:image e o campo url dos dados estruturados estão com o marcador:
+https://SEU-USUARIO.github.io/SEU-REPOSITORIO/
+Depois de publicar, substitua em index.html e sobre-nos.html:
+- SEU-USUARIO pelo usuário/organização GitHub;
+- SEU-REPOSITORIO pelo nome do repositório.
+Se usar domínio próprio, utilize o domínio canônico e ajuste os endereços absolutos.
+A imagem estoflex-compartilhamento.jpg já está pronta em 1200 x 630 px.
+
+DADOS DA EMPRESA
+Estoflex
+Avenida Franklin Delano Roosevelt, 4386 - Conjunto Habitacional Requiao
+Maringá/PR — CEP 87047-420
+Telefone/WhatsApp: (44) 99761-6996
+Link: https://wa.me/5544997616996
+Horário informado: 09h às 18h. O site não especifica dias da semana.
+
+NOTAS
+- O site é um catálogo, não possui carrinho, checkout ou pagamentos.
+- Os nomes e descrições dos modelos são comerciais e foram redigidos com base nas características visíveis nas fotografias e nas descrições recebidas. Não foram acrescentadas especificações técnicas não confirmadas.
+- A fotografia dos proprietários não foi inventada; há um espaço reservado na página Sobre nós.
+- O tema escolhido é salvo no navegador via localStorage.
+- Lighthouse não foi executado neste ambiente; não há alegação de pontuação ou aprovação.
