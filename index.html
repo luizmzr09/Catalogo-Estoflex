@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estoflex | Catálogo de Sofás e Estofados em Maringá</title>
 <meta name="description" content="Conheça os modelos de sofás e estofados da Estoflex em Maringá/PR. Explore nosso catálogo e fale diretamente conosco pelo WhatsApp.">
-<meta name="theme-color" content="#087f91">
+<meta name="theme-color" content="#20aebe">
 <meta name="robots" content="index,follow">
 <!-- Após publicar, substitua os dois endereços abaixo pelo URL público definitivo do GitHub Pages/domínio próprio. -->
 <meta property="og:type" content="website">
@@ -35,8 +35,8 @@
 }
 </script>
 <style>
-:root{--cyan:#087f91;--cyan-dark:#075965;--bg:#f5f8f9;--surface:#fff;--text:#263238;--muted:#63747b;--border:#20282c;--soft:#e8f3f5;--photo:#eaf0f1;--shadow:#00000012;--header:#075965;--focus:#087f91}
-html[data-theme="dark"]{--cyan:#39b9c9;--cyan-dark:#123b43;--bg:#172327;--surface:#202f34;--text:#f0f5f6;--muted:#b1c1c5;--border:#f2f6f7;--soft:#253c42;--photo:#30454b;--shadow:#00000040;--header:#102f35;--focus:#69d4df;color-scheme:dark}
+:root{--cyan:#20aebe;--cyan-dark:#087f91;--bg:#f5f8f9;--surface:#fff;--text:#263238;--muted:#63747b;--border:#20282c;--soft:#e8f3f5;--photo:#eaf0f1;--shadow:#00000012;--header:#087f91;--focus:#087f91}
+html[data-theme="dark"]{--cyan:#49c6d3;--cyan-dark:#174b53;--bg:#172327;--surface:#202f34;--text:#f0f5f6;--muted:#b1c1c5;--border:#f2f6f7;--soft:#253c42;--photo:#30454b;--shadow:#00000040;--header:#102f35;--focus:#69d4df;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;transition:background .2s,color .2s}
@@ -156,7 +156,7 @@ function aplicarTema(tema) {
   themeButton.textContent = dark ? "☀️ Claro" : "🌙 Escuro";
   themeButton.setAttribute("aria-pressed", String(dark));
   themeButton.setAttribute("aria-label", dark ? "Ativar tema claro" : "Ativar tema escuro");
-  document.querySelector('meta[name="theme-color"]').content = dark ? "#172327" : "#087f91";
+  document.querySelector('meta[name="theme-color"]').content = dark ? "#172327" : "#20aebe";
   try { localStorage.setItem("estoflex-tema", tema); } catch (_) {}
 }
 let temaInicial = "light";
@@ -233,7 +233,32 @@ function abrirDetalhes(produto) {
   const img=document.createElement("img");img.src=produto.imagem;img.alt=`${produto.nome} — imagem em tamanho maior`;img.loading="eager";
   foto.appendChild(img);foto.onclick=()=>ampliarImagem(produto.imagem,produto.nome);
   const mensagem=`Olá! Gostaria de conversar sobre o modelo ${produto.nome} da Estoflex.`;
-  $("product-whatsapp").href=`https://wa.me/${TELEFONE}?text=${encodeURIComponent(mensagem)}`;
+  const botaoWhatsApp=$("product-whatsapp");
+  botaoWhatsApp.href=`https://wa.me/${TELEFONE}?text=${encodeURIComponent(mensagem)}`;
+  botaoWhatsApp.onclick=async (evento)=>{
+    // Em navegadores compatíveis (normalmente celulares), abre o menu de compartilhamento
+    // com a foto anexada; o visitante pode escolher o WhatsApp.
+    if(navigator.share && navigator.canShare && window.isSecureContext){
+      evento.preventDefault();
+      try{
+        const resposta=await fetch(produto.imagem,{cache:"force-cache"});
+        if(!resposta.ok) throw new Error("Não foi possível carregar a foto.");
+        const blob=await resposta.blob();
+        const arquivo=new File([blob],`${produto.nome.replace(/[^a-z0-9]/gi,"-").toLowerCase()}.webp`,{type:blob.type||"image/webp"});
+        const dados={files:[arquivo],title:produto.nome,text:mensagem};
+        if(navigator.canShare({files:[arquivo]})){
+          await navigator.share(dados);
+        }else{
+          window.location.href=botaoWhatsApp.href;
+        }
+      }catch(erro){
+        if(erro.name!=="AbortError"){
+          // Se o compartilhamento de arquivo falhar, abre a conversa com o texto do produto.
+          window.location.href=botaoWhatsApp.href;
+        }
+      }
+    }
+  };
   modal.classList.add("active");modal.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";$("close-detail").focus();
 }
 function fecharDetalhes() {

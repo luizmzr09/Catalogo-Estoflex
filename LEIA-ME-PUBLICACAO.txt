@@ -36,3 +36,9 @@ NOTAS
 - A fotografia dos proprietários não foi inventada; há um espaço reservado na página Sobre nós.
 - O tema escolhido é salvo no navegador via localStorage.
 - Lighthouse não foi executado neste ambiente; não há alegação de pontuação ou aprovação.
+
+
+Atualização v2:
+- Paleta ciano mais clara aplicada ao catálogo e à página Sobre nós.
+- Cartão dos proprietários simplificado com espaço branco reservado e nomes Miguel e Nilva.
+- Botão de contato do produto tenta compartilhar a foto anexada em navegadores compatíveis; caso contrário, usa o link normal do WhatsApp com a mensagem.
