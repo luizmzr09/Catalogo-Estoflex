@@ -6,9 +6,3 @@ Conteúdo:
 - imagens/sofa-01.webp até sofa-22.webp: fotos corrigidas para a orientação horizontal e com ajustes leves de nitidez, contraste e cor.
 - imagens/fachada-estoflex.jpg: foto original da fachada, mantida como material adicional.
 - descricoes-produtos.txt: cópia das descrições usadas no catálogo.
-
-COMO PUBLICAR:
-Envie/substitua o index.html e a pasta imagens na raiz do mesmo repositório GitHub Pages. Mantenha a estrutura de pastas e os nomes dos arquivos exatamente como estão.
-
-OBSERVAÇÃO:
-As descrições foram feitas somente com base no que é visualmente identificável nas fotos. Não foram presumidos materiais internos, medidas, mecanismos ou especificações técnicas.

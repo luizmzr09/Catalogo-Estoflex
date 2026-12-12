@@ -53,3 +53,8 @@ Atualização v3:
 Atualização v4:
 - O botão de WhatsApp abre diretamente o chat do número oficial da Estoflex, sem seletor de contatos.
 - A foto não é anexada automaticamente porque links wa.me não aceitam anexos; a mensagem identifica o modelo escolhido.
+
+
+ATUALIZAÇÃO V5
+- A página sobre-nos.html agora inclui a fotografia fornecida dos proprietários (imagens/proprietarios-estoflex.jpg), exibida inteira sem corte.
+- O botão de tema claro/escuro tem dimensões fixas nas duas páginas para evitar mudança de tamanho ao alternar no celular.
